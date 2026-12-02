@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>I'm Sorry, Bala 🤍</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #4b102d, #16000d 65%);
+    color: #fff0f5;
+    font-family: Georgia, serif;
+    overflow-x: hidden;
+}
+
+/* Floating Hearts */
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    color: #ff8ebc;
+    opacity: 0.7;
+    animation: floatUp linear infinite;
+    pointer-events: none;
+    z-index: 0;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Main Card */
+
+.container {
+    position: relative;
+    z-index: 1;
+    width: 90%;
+    max-width: 650px;
+    margin: 60px auto;
+    padding: 35px 25px;
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 190, 220, 0.25);
+    border-radius: 25px;
+
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 40px rgba(255, 50, 130, 0.15);
+
+    animation: appear 1.5s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.small {
+    color: #ffb8d5;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: clamp(35px, 8vw, 58px);
+    color: #ffb4d2;
+    text-shadow: 0 0 20px #ff4d94;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #ffd7e7;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.heart-icon {
+    font-size: 55px;
+    margin: 20px 0;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+/* Sorry Message */
+
+.message {
+    text-align: left;
+    line-height: 1.9;
+    font-size: 16px;
+    color: #ffeaf2;
+    white-space: pre-line;
+    margin: 25px 0;
+}
+
+/* Sorry Button */
+
+button {
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-family: Georgia, serif;
+    transition: 0.3s;
+}
+
+.sorry-btn {
+    background: linear-gradient(135deg, #ff4d94, #b51f63);
+    color: white;
+    padding: 15px 30px;
+    border-radius: 35px;
+    font-size: 17px;
+    box-shadow: 0 0 20px rgba(255, 77, 148, 0.4);
+    margin-top: 10px;
+}
+
+.sorry-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px #ff4d94;
+}
+
+/* Final Message */
+
+#finalMessage {
+    display: none;
+    margin-top: 25px;
+    color: #ffb4d2;
+    font-size: 20px;
+    line-height: 1.8;
+    animation: appear 1s ease;
+}
+
+.footer {
+    margin-top: 35px;
+    color: #c88ba7;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 500px) {
+    .container {
+        margin: 25px auto;
+        padding: 30px 20px;
+    }
+
+    .message {
+        font-size: 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <p class="small">A LITTLE MESSAGE FOR YOU</p>
+
+    <h1>I'm Sorry</h1>
+
+    <p class="subtitle">For someone really special…</p>
+
+    <div class="heart-icon">🤍</div>
+
+    <div class="message">Hey Bala… 🤍
+
+Aaj aapla bhetaycha plan hota na…
+Pan mala yeta aal nahi.
+
+Mala mahit aahe ki tu aaj bhetayla excited hotis, ani aapli bhet nahi zali mhanun tula vait vatla asel.
+
+Aaj tu already uncomfortable hotis, ani ashya veles mala tujhya sobat thoda vel ghalvaycha hota.
+
+Mi pan aajchya bhetisathi khup excited hoto, pan unfortunately aaj te possible zala nahi.
+
+Tujha rag mala samajtoy… ani tu upset asshil tar tyat tuzhi kahi chuk nahi.
+
+I’m really sorry, Bala… 🥺
+
+Mala fakt evdhach sangaychay ki aaj bhet nahi zali, yacha mala pan khup regret aahe.
+
+Next time aapla plan nakkich proper karuya.
+
+Please, aajcha rag thoda kami kar na… 🤍
+
+Sorry for today, Madam ji. 🫶🏻</div>
+
+    <button class="sorry-btn" onclick="forgiveMe()">
+        Ekda maaf kar na… 🤍
+    </button>
+
+    <div id="finalMessage">
+        Thank you for reading this… 🤍<br>
+        Tu majhyasathi khup special ahes.<br>
+        Take care, Bala 🫶🏻
+    </div>
+
+    <div class="footer">
+        MADE WITH A SORRY & A LITTLE LOVE
+    </div>
+
+</div>
+
+<script>
+
+// Floating Hearts Animation
+
+function createHeart() {
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+    heart.innerHTML = Math.random() > 0.5 ? "♡" : "♥";
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (15 + Math.random() * 25) + "px";
+    heart.style.animationDuration = (5 + Math.random() * 7) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 12000);
+}
+
+setInterval(createHeart, 500);
+
+
+// Forgive Button
+
+function forgiveMe() {
+    const message = document.getElementById("finalMessage");
+
+    message.style.display = "block";
+
+    document.querySelector(".sorry-btn").innerHTML =
+        "Thank you for reading 🤍";
+
+    message.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+}
+
+</script>
+
+</body>
+</html>
